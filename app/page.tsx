@@ -355,7 +355,7 @@ export default function HomePage() {
               <div>
                 <h1 className="text-2xl font-bold mb-1.5">Yiğit Gedikoğlu</h1>
                 <p className="text-neutral-400 text-sm">
-                  Projelerimi, çalışmalarımı ve yüklediğim PDF/not kaynaklarıyla beslenen kişisel yapay zeka asistanımı burada bir araya getiriyorum.
+                  Projelerimi ve çalışmalarımı takip edebilirsiniz. Eğittiğim yapay zekayı kullanabilirsiniz.
                 </p>
               </div>
               <button
@@ -368,13 +368,13 @@ export default function HomePage() {
 
             <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
               <div className="p-5 rounded-xl border border-neutral-800 bg-neutral-900/40">
-                <h2 className="font-semibold text-lg mb-1">Çalışma Alanı #1</h2>
+                <h2 className="font-semibold text-lg mb-1">Uygulamalar</h2>
                 <p className="text-sm text-neutral-400">
-                  Projelerinin, analizlerinin veya tasarımlarının detaylarını bu kartlara ekleyebilirsin.
+                  Geliştirilen uygulamaları buradan takip edebilirsin.
                 </p>
               </div>
               <div className="p-5 rounded-xl border border-neutral-800 bg-neutral-900/40">
-                <h2 className="font-semibold text-lg mb-1">Çalışma Alanı #2</h2>
+                <h2 className="font-semibold text-lg mb-1">Kütüphane #2</h2>
                 <p className="text-sm text-neutral-400">
                   Yüklü kaynak sayısı: <strong className="text-emerald-300">{sources.length}</strong>. Ziyaretçiler &quot;Yapay Zeka&quot; sekmesinden soru sorabilir.
                 </p>
