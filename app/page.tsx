@@ -499,7 +499,6 @@ export default function HomePage() {
               >
                 <h2 className="text-xl font-semibold">Yönetim Paneli Girişi</h2>
                 <p className="text-sm text-neutral-400">
-                  Asistanı eğitmek, PDF yüklemek ve kaynakları yönetmek için <code className="text-amber-300">.env.local</code> içindeki <code className="text-amber-300">ADMIN_PASSWORD</code> şifresini gir.
                 </p>
                 {loginError && (
                   <div className="p-3 rounded-xl bg-rose-950/60 border border-rose-800 text-rose-300 text-sm">
