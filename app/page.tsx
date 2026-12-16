@@ -331,16 +331,7 @@ export default function HomePage() {
               Çalışmalarım
             </button>
 
-            <button
-              onClick={() => setActiveTab("asistan")}
-              className={`px-3.5 py-1.5 rounded-lg text-sm font-medium transition ${
-                activeTab === "asistan"
-                  ? "bg-emerald-400 text-neutral-950"
-                  : "bg-emerald-500/15 text-emerald-300 hover:bg-emerald-500/25"
-              }`}
-            >
-              Yapay Zeka
-            </button>
+            
 
             <button
               onClick={() => setActiveTab("admin")}
@@ -371,7 +362,7 @@ export default function HomePage() {
                 onClick={() => setActiveTab("asistan")}
                 className="px-4 py-2 rounded-xl bg-emerald-400 text-neutral-950 font-medium text-sm hover:bg-emerald-300 transition shrink-0"
               >
-                Asistanı Aç
+                Yüce Honos
               </button>
             </div>
 
