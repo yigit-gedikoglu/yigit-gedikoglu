@@ -88,7 +88,7 @@ Kuralların:
       : `KULLANICI KAYNAKLARI: (Henüz hiç kaynak yüklenmemiş.)\n\nSORU: ${message}`;
 
     const response = await ai.models.generateContent({
-      model: "gemini-2.5-flash",
+      model: "gemini-4-hydrogen",
       contents: [
         ...formattedHistory,
         { role: "user", parts: [{ text: promptText }] },
